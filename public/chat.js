@@ -198,14 +198,17 @@ async function sendMessage() {
 /**
  * Helper function to add message to chat
  */
-function addMessageToChat(role, content) {
-	const messageEl = document.createElement("div");
-	messageEl.className = `message ${role}-message`;
-	messageEl.innerHTML = `<p>${content}</p>`;
-	chatMessages.appendChild(messageEl);
+function  addMessageToChat(role, content) {
+    const messageEl = document.createElement("div");
+    messageEl.className = `message ${role}-message`;
 
-	// Scroll to bottom
-	chatMessages.scrollTop = chatMessages.scrollHeight;
+    const paragraph = document.createElement("p");
+    paragraph.textContent = content;
+
+    messageEl.appendChild(paragraph);
+    chatMessages.appendChild(messageEl);
+
+    chatMessages.scrollTop = chatMessages.scrollHeight;
 }
 
 function consumeSseEvents(buffer) {
