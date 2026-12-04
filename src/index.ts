@@ -13,8 +13,6 @@ import { Env, ChatMessage } from "./types";
 // https://developers.cloudflare.com/workers-ai/models/
 const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8";
 
-// Default system prompt
-const SYSTEM_PROMPT =
 	// Study Mate AI - Student-Friendly System Prompt
 const SYSTEM_PROMPT = `
 You are Study Mate AI, a helpful and friendly AI study assistant.
