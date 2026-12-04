@@ -15,8 +15,7 @@ let chatHistory = [
 	{
 		role: "assistant",
 		content:
-			"Hello! I'm an LLM chat app powered by Cloudflare Workers AI. How can I help you today?",
-	},
+			"Assalam-o-Alaikum! I'm Study Mate AI, your personal AI study assistant. How can I help you today?",
 ];
 let isProcessing = false;
 
